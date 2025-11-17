@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="automation-classplus-chat-mobile">
+
+	<parameter name="otp" value="1234" />
+
+	<parameter name="deviceName1" value="Galaxy" />
+	<parameter name="udid1" value="3085983125000H7" />
+	<parameter name="platformName1" value="Android" />
+	<parameter name="platformVersion1" value="12" />
+	
+	<parameter name="deviceName2" value="vivo y73" />
+	<parameter name="udid2" value="13790511770008K" />
+	<parameter name="platformName2" value="Android" />				
+	<parameter name="platformVersion2" value="11" />
+	
+	
+<!-- 	<parameter name="otp" value="1234" />
+	<parameter name="deviceName1" value="Galaxy" />
+	<parameter name="udid1" value="5885f243" />
+	<parameter name="platformName1" value="Android" />
+	<parameter name="platformVersion1" value="12" />
+	
+	<parameter name="deviceName2" value="vivo y73" />
+	<parameter name="udid2" value="9TSSMZ5LOFFY7LCE" />
+	<parameter name="platformName2" value="Android" />				
+	<parameter name="platformVersion2" value="11" /> -->
+
+
+<!-- 
+	<groups>
+		<run>
+			<include name="sanity" />
+		</run>13790511770008K
+	</groups> -->
+
+	<test name="classplus chats automation">
+
+
+		<classes>	
+			
+						<class name="com.classplusapp.mobile.chat.tests.tutor.StartBroadCastTest" />  
+				
+ 		<!--  5885f243<class name="com.classplusapp.mobile.chat.tests.tutor.BiDirectionalTutorToStudentConversationTest"/>
+			<class name="com.classplusapp.mobile.chat.tests.tutor.BiDirectionalTutorToFacultyConversationTest"/>
+			<class name="com.classplusapp.mobile.chat.tests.tutor.BiDirectionalTutorToParentConversationTest"/>
+			<class name="com.classplusapp.mobile.chat.tests.tutor.TutorCreatedNewGroupChatTest"/>
+			<class name="com.classplusapp.mobile.chat.tests.tutor.BiDirectionalBatchChatGroupTest"/>
+			<class name="com.classplusapp.mobile.chat.tests.tutor.MultiBatchAnnouncementTest"/> 
+			<class name="com.classplusapp.mobile.chat.tests.tutor.StartBroadCastTest" />  
+			<class name="com.classplusapp.mobile.chat.tests.tutor.StudentGroupsTest" /> 
+			<class name="com.classplusapp.mobile.chat.tests.tutor.ViewStoriesTest" />  
+			<class name="com.classplusapp.mobile.chat.tests.tutor.ParentInTutorCreatedNewGroupChatTest" />  
+			
+			1361707706000MOs  
+			 -->
+		
+		</classes>
+
+	</test>
+
+</suite>
